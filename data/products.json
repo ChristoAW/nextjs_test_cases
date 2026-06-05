@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Laptop Gaming ASUS", "price": 15000000 },
+  { "id": 2, "name": "Mouse Wireless Logitech", "price": 350000 },
+  { "id": 3, "name": "Keyboard Mechanical Gateron", "price": 850000 }
+]

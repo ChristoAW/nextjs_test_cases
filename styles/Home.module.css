@@ -1,0 +1,79 @@
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  opacity: 0.6;
+  margin-bottom: 40px;
+  font-size: 0.95rem;
+}
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  border: 1px solid rgba(128, 128, 128, 0.2);
+  border-radius: 12px;
+  background: rgba(128, 128, 128, 0.05);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  transform: translateX(5px);
+  border-color: #0070f3;
+  background: rgba(0, 112, 243, 0.05);
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  background: #0070f3;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-right: 15px;
+}
+
+.info {
+  flex-grow: 1;
+}
+
+.userName {
+  font-size: 1.1rem;
+  margin: 0 0 4px 0;
+}
+
+.userEmail {
+  margin: 0;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.arrow {
+  font-size: 1.2rem;
+  color: #0070f3;
+  transition: transform 0.2s;
+}
+
+.card:hover .arrow {
+  transform: translateX(3px);
+}
